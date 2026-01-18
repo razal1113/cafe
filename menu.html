@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | The Glass Bean</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .menu-category {
+            margin-bottom: 5rem;
+        }
+
+        .menu-category h2 {
+            border-bottom: 2px solid var(--accent-green);
+            display: inline-block;
+            margin-bottom: 2.5rem;
+            padding-bottom: 0.5rem;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .item-info h3 {
+            margin-bottom: 0.2rem;
+            font-size: 1.1rem;
+        }
+
+        .item-info p {
+            font-size: 0.9rem;
+            color: var(--secondary-brown);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="glass-effect">
+            <a href="index.html" class="logo">The Glass Bean</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main style="padding-top: 150px;">
+        <section>
+            <div class="section-title">
+                <h1>Our Menu</h1>
+                <p>Curated flavors for every time of day.</p>
+            </div>
+
+            <!-- Breakfast -->
+            <div class="menu-category">
+                <h2>Breakfast</h2>
+                <div class="grid">
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Artisan Avocado Toast</h3>
+                            <p>Sourdough, smashed avocado, chili flakes, poached eggs.</p>
+                        </div>
+                        <span class="price">$12.00</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Açai Bliss Bowl</h3>
+                            <p>Organic açai, house granola, berries, honey drizzle.</p>
+                        </div>
+                        <span class="price">$10.50</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Smoked Salmon Bagel</h3>
+                            <p>Everything bagel, cream cheese, capers, red onion.</p>
+                        </div>
+                        <span class="price">$13.50</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Maple Glazed Croissant</h3>
+                            <p>Flaky pastry with a light maple and pecan crust.</p>
+                        </div>
+                        <span class="price">$4.50</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lunch -->
+            <div class="menu-category">
+                <h2>Lunch</h2>
+                <div class="grid">
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Mediterranean Buddha Bowl</h3>
+                            <p>Quinoa, roasted chickpeas, kale, tahini dressing.</p>
+                        </div>
+                        <span class="price">$14.00</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Pesto Chicken Panini</h3>
+                            <p>Grilled chicken, basil pesto, mozzarella, tomato.</p>
+                        </div>
+                        <span class="price">$13.00</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Truffle Mushroom Soup</h3>
+                            <p>Creamy wild mushrooms with a touch of truffle oil.</p>
+                        </div>
+                        <span class="price">$9.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-category">
+                <h2>Drinks & Coffee</h2>
+                <div class="grid">
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Signature Lavender Latte</h3>
+                            <p>Espresso, milk, organic lavender syrup.</p>
+                        </div>
+                        <span class="price">$5.50</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Nitro Cold Brew</h3>
+                            <p>Smooth, velvety, and high-caffeine cold brew.</p>
+                        </div>
+                        <span class="price">$4.75</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Ceremonial Matcha Latte</h3>
+                            <p>Pure Japanese matcha whisked with oat milk.</p>
+                        </div>
+                        <span class="price">$6.00</span>
+                    </div>
+                    <div class="menu-item glass-effect">
+                        <div class="item-info">
+                            <h3>Honey Ginger Fizz</h3>
+                            <p>Sparkling water with fresh ginger and raw honey.</p>
+                        </div>
+                        <span class="price">$5.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>The Glass Bean</h4>
+                <p>Join us for a cup of perfection.</p>
+                <div class="social-links">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Hours</h4>
+                <p>Mon - Fri: 7:00 AM - 8:00 PM</p>
+                <p>Sat - Sun: 8:00 AM - 9:00 PM</p>
+            </div>
+            <div class="footer-section">
+                <h4>Location</h4>
+                <p>123 Coffee Lane<br>Brew City, BC 45678</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
